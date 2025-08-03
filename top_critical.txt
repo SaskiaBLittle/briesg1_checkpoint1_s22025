@@ -1,0 +1,10 @@
+server 37
+jul 33
+systemd 14
+user 13
+sshd 11
+for 10
+failed 8
+from 7
+kernel 7
+port 6
